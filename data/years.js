@@ -51,7 +51,7 @@ window.BIOKDD_YEARS = [
   {y:2009, n:'—',    loc:'(Paris)',                    theme:'Workshop not held this year',                                     phase:1, url:'#', skip:true},
   {y:2010, n:'9th',  loc:'Arlington, VA',              theme:'Mining biocomplexity — from molecular systems to health',         phase:2, url:'https://biokdd.org/biokdd10/'},
   {y:2011, n:'10th', loc:'San Diego, CA',              theme:'Data-mining challenges in next-generation sequencing',            phase:2, url:'https://biokdd.org/biokdd11/'},
-  {y:2012, n:'11th', loc:'Beijing, China',             theme:'Open call · post-genomic data mining',                            phase:2, url:'https://biokdd.org/biokdd12/'},
+  {y:2012, n:'11th', loc:'Beijing, China',             theme:'Open call · post-genomic data mining',                            phase:2, url:'./biokdd12/index.html'},
   {y:2013, n:'12th', loc:'Chicago, IL',                theme:'Building network and predictive models',                          phase:2, url:'https://biokdd.org/biokdd13/'},
   {y:2014, n:'13th', loc:'New York City',              theme:'Knowledge discovery using big data in biomedical systems',        phase:2, url:'https://biokdd.org/biokdd14/'},
   {y:2015, n:'14th', loc:'Sydney, Australia',          theme:'Knowledge discovery on complex biological & medical data',        phase:3, url:'https://biokdd.org/biokdd15/'},
